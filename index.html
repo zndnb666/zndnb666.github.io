@@ -189,8 +189,12 @@ body.dark-mode .notice-title{color:#e2d2ff;background:rgba(138,74,255,.18);borde
 /* 下载弹窗 */
 .zz-modal{display:none;position:fixed;inset:0;z-index:10008;background:rgba(8,4,18,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:18px;}
 .zz-modal.zz-open{display:flex;}
-.zz-board{width:100%;max-width:480px;max-height:88vh;overflow:auto;background:var(--card-bg);border:2px solid var(--card-border);
-  border-radius:20px;padding:22px;color:var(--text-main);box-shadow:0 20px 60px rgba(25,8,45,.4);animation:zzIn .28s cubic-bezier(.22,1,.36,1);}
+.zz-board{width:100%;max-width:480px;max-height:82vh;overflow:auto;background:var(--card-bg);border:2px solid var(--card-border);
+  border-radius:20px;padding:22px;color:var(--text-main);box-shadow:0 20px 60px rgba(25,8,45,.4);animation:zzIn .28s cubic-bezier(.22,1,.36,1);
+  display:flex;flex-direction:column;}
+.zz-board>*{flex:0 0 auto;}
+.zz-go-bar{position:sticky;bottom:-22px;z-index:3;margin:18px -22px -22px;padding:14px 22px 22px;
+  background:var(--card-bg);border-top:1px solid rgba(138,74,255,.18);border-radius:0 0 18px 18px;}
 @keyframes zzIn{from{transform:translateY(18px) scale(.96);opacity:0}to{transform:none;opacity:1}}
 .zz-hd{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
 .zz-hd h2{font-size:20px;margin:0;color:var(--text-main);}
@@ -202,10 +206,10 @@ body.dark-mode .notice-title{color:#e2d2ff;background:rgba(138,74,255,.18);borde
 .zz-sec{font-size:13px;font-weight:800;color:var(--text-main);margin:16px 0 7px;}
 .zz-list{margin:0;padding-left:18px;font-size:12.5px;color:var(--text-sub);line-height:1.85;}
 .zz-note{background:rgba(138,74,255,.08);border:1px solid rgba(138,74,255,.22);border-radius:12px;padding:10px 12px;font-size:11.5px;color:var(--text-sub);line-height:1.7;}
-.zz-go{display:block;width:100%;border:none;cursor:pointer;margin-top:18px;color:#fff;font-size:16px;font-weight:800;
+.zz-go{display:block;width:100%;border:none;cursor:pointer;color:#fff;font-size:16px;font-weight:800;
   background:linear-gradient(135deg,#8a4aff,#b06bff);border-radius:24px;padding:14px;box-shadow:0 10px 26px rgba(138,74,255,.42);}
 .zz-go:hover{filter:brightness(1.1);} .zz-go:active{transform:scale(.98);}
-.zz-toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;
+.zz-toast{position:fixed;left:50%;top:14px;transform:translateX(-50%) translateY(-20px);opacity:0;pointer-events:none;
   background:var(--card-bg);color:var(--text-main);border:2px solid var(--card-border);border-radius:22px;padding:11px 20px;font-size:13px;z-index:10009;transition:all .25s;box-shadow:0 10px 30px rgba(0,0,0,.3);}
 .zz-toast.zz-on{opacity:1;transform:translateX(-50%) translateY(0);}
 </style>
@@ -304,7 +308,7 @@ body.dark-mode .notice-title{color:#e2d2ff;background:rgba(138,74,255,.18);borde
       <li>全部检测在本机完成，不上传、不回传任何数据</li>
     </ul>
     <div class="zz-note" style="margin-top:14px">安装提示：下载完成后点击安装包；若系统提示「未知来源」，请允许本次安装。首次打开按需授予权限即可，基础防护无需 Root。</div>
-    <button class="zz-go" id="zzDl">⬇ 下载安装包（APK）</button>
+    <div class="zz-go-bar"><button class="zz-go" id="zzDl">⬇ 下载安装包（APK）</button></div>
   </div>
 </div>
 <div class="zz-toast" id="zzToast">提示</div>
@@ -581,7 +585,7 @@ document.querySelectorAll('.game-item[data-game]').forEach(function(el){el.oncli
 <script>
 (function(){
   var CONFIG = {
-    apkUrl: "",              // 必填：你的 APK 真实下载地址，例：https://你的域名/apk/zunzhe-8.2.0.apk
+    apkUrl: "https://zndnb666.github.io/apk/zunzhe-8.2.0.apk",  // APK 直链（按此文件名上传即可）
     apkSize: "",             // 可选：如 "18.6 MB"，留空则显示"以实际文件为准"
     version: "8.2.0 (8)"     // 显示用版本号
   };
