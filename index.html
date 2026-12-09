@@ -28,7 +28,8 @@ body.dark-mode {
   --nav-bg: rgba(26,16,40,0.85);
   --panel-bg: rgba(40, 40, 50, 0.5);
   --panel-border: rgba(150, 150, 160, 0.3);
-}body {
+}
+body {
   background: var(--bg-body);
   background-image: radial-gradient(ellipse at 15% 15%, rgba(255,225,245,0.65) 0%, transparent 55%),
                     radial-gradient(ellipse at 85% 20%, rgba(215,235,255,0.6) 0%, transparent 50%),
@@ -45,21 +46,22 @@ body.dark-mode {
 @keyframes flakeFall {
   0% { transform: translateY(-10vh) translateX(0) rotate(0deg); opacity: 0.9; }
   100% { transform: translateY(112vh) translateX(55px) rotate(220deg); opacity: 0.25; }
-}#gamePage { position: relative; z-index: 1; padding: 36px 22px 120px; max-width: 1180px; margin: 0 auto; }
+}
+#gamePage { position: relative; z-index: 1; padding: 36px 22px 120px; max-width: 1180px; margin: 0 auto; }
 .hero { text-align: center; margin-bottom: 36px; position: relative; }
 .welcome { display: block; font-size: 42px; font-weight: 600; color: var(--text-main); letter-spacing: 4px; line-height: 1.1; }
 .title-row { display: flex; align-items: baseline; justify-content: center; gap: 10px; }
 .page-title { font-size: 56px; font-weight: 900; color: var(--text-main); letter-spacing: 8px; margin: 0; }
 .site-label { font-size: 28px; font-weight: 700; color: var(--text-main); letter-spacing: 4px; }
 .slogan { display: block; margin-top: 12px; font-size: clamp(10px, 2.6vw, 16px); color: var(--text-main); white-space: nowrap; }
-
 #themeToggle {
   position: absolute; top: 0; right: 0; font-size: 24px; cursor: pointer;
   background: var(--card-bg); border: 2px solid var(--card-border);
   border-radius: 50%; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;
   transition: 0.3s;
 }
-#themeToggle:hover { transform: scale(1.1); }.section-title {
+#themeToggle:hover { transform: scale(1.1); }
+.section-title {
   display: flex; align-items: center; gap: 12px; margin: 46px 0 20px; padding: 11px 20px;
   font-size: 21px; font-weight: 800; color: var(--text-main); border-left: 6px solid #8a4aff;
   background: var(--card-bg); backdrop-filter: blur(12px);
@@ -75,14 +77,16 @@ body.dark-mode {
   box-shadow: 0 4px 22px rgba(25,8,45,0.1);
 }
 .game-item:hover { transform: translateY(-5px) scale(1.012); border-color: #8a4aff; box-shadow: 0 16px 42px rgba(50,15,90,0.2); }
-.game-item .inner { padding: 17px; display: flex; flex-direction: column; height: 100%; position: relative; z-index: 1; }.game-icon { font-size: 32px; line-height: 1; margin-bottom: 7px; display: flex; align-items: center; gap: 8px; }
+.game-item .inner { padding: 17px; display: flex; flex-direction: column; height: 100%; position: relative; z-index: 1; }
+.game-icon { font-size: 32px; line-height: 1; margin-bottom: 7px; display: flex; align-items: center; gap: 8px; }
 .icon-badge { font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: #8a4aff; color: #fff; }
 .game-name { font-size: 16.5px; font-weight: 800; color: var(--text-main); margin-bottom: 4px; letter-spacing: 0.3px; }
 .game-desc { font-size: 12px; color: var(--text-sub); line-height: 1.5; flex: 1; }
 .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 9px; }
 .tag { font-size: 10px; padding: 2px 8px; border-radius: 20px; border: 1px solid var(--text-main); color: var(--text-main); font-weight: 600; background: transparent; }
 .tag.hot { background: #8a4aff; color: #fff; border-color: #8a4aff; }
-.tag.green { border-color: #22c55e; color: #22c55e; }.game-modal { display: none; position: fixed; inset: 0; z-index: 9998; background: rgba(8,4,18,0.85); backdrop-filter: blur(8px); align-items: center; justify-content: center; padding: 18px; }
+.tag.green { border-color: #22c55e; color: #22c55e; }
+.game-modal { display: none; position: fixed; inset: 0; z-index: 9998; background: rgba(8,4,18,0.85); backdrop-filter: blur(8px); align-items: center; justify-content: center; padding: 18px; }
 .game-modal.open { display: flex; }
 .board {
   background: var(--card-bg); border: 2px solid var(--card-border);
@@ -95,33 +99,24 @@ body.dark-mode {
 .info { color: var(--text-sub); font-size: 13.5px; margin: 5px 0; }
 .restart-btn { background: #8a4aff; color: #fff; border: none; padding: 10px 23px; border-radius: 10px; font-size: 14.5px; cursor: pointer; font-weight: 600; }
 #bottomNav { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); width: calc(100% - 40px); max-width: 400px; background: var(--nav-bg); backdrop-filter: blur(20px); border-radius: 30px; display: flex; justify-content: space-around; padding: 10px 15px; box-shadow: 0 8px 32px rgba(0,0,0,0.12); z-index: 10005; border: 1px solid var(--card-border); opacity: 0; pointer-events: none; transition: 0.3s; }
-#bottomNav.active { opacity: 1; pointer-events: auto; }.nav-item { display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer; flex: 1; }
+#bottomNav.active { opacity: 1; pointer-events: auto; }
+.nav-item { display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer; flex: 1; }
 .nav-icon-wrap { width: 44px; height: 32px; display: flex; align-items: center; justify-content: center; border-radius: 16px; transition: 0.3s; font-size: 20px; }
 .nav-item span { font-size: 12px; font-weight: 600; color: var(--text-sub); transition: 0.3s; }
 .nav-item.active .nav-icon-wrap { background: rgba(138,74,255,0.15); }
 .nav-item.active span { color: #8a4aff; }
-
-/* ===== 灰色玻璃质感面板（聊天/个人/游戏库通用） ===== */
 #chatPanel, #userPanel, #libraryPanel {
   position: fixed; bottom: 85px; left: 50%; transform: translateX(-50%) translateY(20px);
   width: calc(100% - 40px); max-width: 450px; height: 80vh; max-height: 800px;
-  background: var(--panel-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border-radius: 20px;
-  box-shadow: 0 10px 40px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.2);
-  display: flex; flex-direction: column;
-  overflow: hidden; z-index: 10004;
-  border: 1px solid var(--panel-border);
+  background: var(--panel-bg); backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur);
+  border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.2), inset 0 1px 0 rgba(255,255,255,0.2);
+  display: flex; flex-direction: column; overflow: hidden; z-index: 10004; border: 1px solid var(--panel-border);
   opacity: 0; pointer-events: none; transition: 0.3s;
 }
-#chatPanel.open, #userPanel.open, #libraryPanel.open { opacity: 1; pointer-events: auto; transform: translateX(-50%) translateY(0); }.chat-header, .up-header, .lib-header {
-  background: rgba(80, 80, 90, 0.5);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  color: #fff; padding: 12px 14px;
-  display: flex; align-items: center; gap: 10px; font-weight: 700;
-  border-bottom: 1px solid rgba(255,255,255,0.1);
+#chatPanel.open, #userPanel.open, #libraryPanel.open { opacity: 1; pointer-events: auto; transform: translateX(-50%) translateY(0); }
+.chat-header, .up-header, .lib-header {
+  background: rgba(80, 80, 90, 0.5); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  color: #fff; padding: 12px 14px; display: flex; align-items: center; gap: 10px; font-weight: 700; border-bottom: 1px solid rgba(255,255,255,0.1);
 }
 .chat-back, .chat-close, .up-close, .lib-close { cursor: pointer; font-size: 22px; margin-left: auto; }
 .chat-title, .lib-title { flex: 1; font-size: 15px; text-align: center; }
@@ -131,9 +126,9 @@ body.dark-mode {
 .chat-avatar { width: 36px; height: 36px; border-radius: 50%; background: rgba(138,74,255,0.8); display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; color: #fff; cursor: pointer; border: 1px solid rgba(255,255,255,0.2);}
 .chat-bubble-wrap { max-width: 72%; }
 .chat-name { font-size: 11px; color: rgba(255,255,255,0.7); margin-bottom: 3px; padding: 0 4px; }
-.chat-msg.self .chat-name { text-align: right; }
 .chat-bubble { padding: 9px 13px; border-radius: 14px; background: rgba(255,255,255,0.15); font-size: 14px; line-height: 1.5; word-break: break-word; color: #fff; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(4px); }
-.chat-msg.self .chat-bubble { background: rgba(138,74,255,0.7); color: #fff; border: none; }.chat-input-bar { display: flex; gap: 8px; padding: 10px 12px; background: rgba(60,60,70,0.4); backdrop-filter: blur(10px); border-top: 1px solid rgba(255,255,255,0.1); }
+.chat-msg.self .chat-bubble { background: rgba(138,74,255,0.7); color: #fff; border: none; }
+.chat-input-bar { display: flex; gap: 8px; padding: 10px 12px; background: rgba(60,60,70,0.4); backdrop-filter: blur(10px); border-top: 1px solid rgba(255,255,255,0.1); }
 .chat-input { flex: 1; padding: 9px 14px; border: 1px solid rgba(255,255,255,0.2); border-radius: 20px; font-size: 14px; outline: none; background: rgba(255,255,255,0.08); color: #fff; }
 .chat-input::placeholder { color: rgba(255,255,255,0.5); }
 .chat-send { padding: 9px 20px; background: rgba(138,74,255,0.8); color: #fff; border: none; border-radius: 20px; font-size: 14px; font-weight: 600; cursor: pointer; }
@@ -147,7 +142,8 @@ body.dark-mode {
 .lib-item { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px 10px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 12px; text-decoration: none; color: #fff; backdrop-filter: blur(4px); }
 .lib-icon { font-size: 32px; margin-bottom: 8px; }
 .lib-name { font-size: 14px; font-weight: 700; text-align: center; }
-.lib-desc { font-size: 11px; color: rgba(255,255,255,0.6); margin-top: 4px; text-align: center; }#noticeOverlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 10001; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.4); }
+.lib-desc { font-size: 11px; color: rgba(255,255,255,0.6); margin-top: 4px; text-align: center; }
+#noticeOverlay { position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 10001; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.4); }
 #noticePanel { position: absolute; top: 20px; left: 20px; right: 20px; bottom: 20px; background: #fff; border-radius: 16px; box-shadow: 0 0 50px rgba(0,0,0,0.25); display: flex; flex-direction: column; align-items: center; padding: 28px 24px; overflow-y: auto; animation: noticeIn 0.7s cubic-bezier(0.22,1,0.36,1) forwards; }
 @keyframes noticeIn { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 #noticeOverlay.closing #noticePanel { animation: noticeOut 0.5s forwards; }
@@ -156,47 +152,162 @@ body.dark-mode {
 .notice-content { width: 100%; max-width: 640px; text-align: left; color: #000; font-size: 16px; line-height: 1.9; }
 .notice-content p { margin-bottom: 14px; }
 #closeNotice { margin-top: 28px; padding: 10px 36px; background: #000; color: #fff; border: none; border-radius: 8px; font-size: 15px; cursor: pointer; }
+
+
+/* ===== 通知关键词变色（尊者工具宣传） ===== */
+.notice-content .kw{border-radius:5px;padding:0 3px;font-weight:700;}
+.notice-content .kw-title{display:inline-block;margin:4px 0 2px;font-size:18px;font-weight:900;letter-spacing:1px;
+  background:linear-gradient(90deg,#8a4aff,#ff4fa3,#ff8a3d);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#8a4aff;}
+.notice-content .kw-label{color:#8a4aff;}
+.notice-content .kw-product{color:#fff;background:linear-gradient(135deg,#8a4aff,#b06bff);padding:1px 7px;box-shadow:0 2px 8px rgba(138,74,255,.35);}
+.notice-content .kw-core{color:#0a7d3f;background:rgba(34,197,94,.12);}
+.kw-nowrap{white-space:nowrap;}
+body.dark-mode .notice-content .kw-core{color:#5cff9d;background:rgba(92,255,157,.14);}
+body.dark-mode .notice-content{color:#e2d2ff;}
+body.dark-mode #noticePanel{background:#1a1028;}
+body.dark-mode .notice-title{color:#e2d2ff;background:rgba(138,74,255,.18);border-color:#8a4aff;}
+
+/* ===== 尊者工具 · 官方下载卡片（复用网站变量，明暗主题自适应） ===== */
+.zz-card{grid-column:1/-1;flex-direction:row;align-items:center;gap:20px;min-height:150px;padding:20px 22px;
+  border-color:#8a4aff;background:linear-gradient(120deg,rgba(138,74,255,.14),var(--card-bg) 58%);}
+.zz-card .zz-logo{width:76px;height:76px;flex:0 0 auto;border-radius:20px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(145deg,#3a1a6b,#12061f);box-shadow:0 8px 22px rgba(70,15,110,.35),inset 0 1px 0 rgba(255,255,255,.18);}
+.zz-card .zz-logo svg{width:58px;height:58px;display:block;}
+.zz-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px;position:relative;z-index:1;}
+.zz-title{font-size:19px;font-weight:900;color:var(--text-main);display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.zz-badge{font-size:10px;font-weight:800;padding:3px 9px;border-radius:8px;background:#8a4aff;color:#fff;letter-spacing:.3px;}
+.zz-ver{font-size:11px;font-weight:700;color:#8a4aff;border:1px solid #8a4aff;border-radius:20px;padding:2px 9px;}
+.zz-desc{font-size:12.5px;color:var(--text-sub);line-height:1.65;}
+.zz-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px;}
+.zz-tags .tag{font-size:10px;}
+.zz-dlbtn{flex:0 0 auto;align-self:center;position:relative;z-index:1;border:none;cursor:pointer;color:#fff;font-size:14px;font-weight:800;
+  background:linear-gradient(135deg,#8a4aff,#b06bff);border-radius:24px;padding:13px 21px;white-space:nowrap;
+  box-shadow:0 10px 24px rgba(138,74,255,.4);transition:transform .15s,filter .2s;}
+.zz-dlbtn:hover{filter:brightness(1.1);transform:translateY(-2px);} .zz-dlbtn:active{transform:scale(.96);}
+@media(max-width:560px){.zz-card{flex-direction:column;align-items:flex-start;}.zz-dlbtn{width:100%;align-self:stretch;}
+  .zz-sect{flex-wrap:wrap;}.zz-sect .sub{margin-left:0;width:100%;text-align:left;padding-top:2px;}}
+/* 下载弹窗 */
+.zz-modal{display:none;position:fixed;inset:0;z-index:10008;background:rgba(8,4,18,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:18px;}
+.zz-modal.zz-open{display:flex;}
+.zz-board{width:100%;max-width:480px;max-height:88vh;overflow:auto;background:var(--card-bg);border:2px solid var(--card-border);
+  border-radius:20px;padding:22px;color:var(--text-main);box-shadow:0 20px 60px rgba(25,8,45,.4);animation:zzIn .28s cubic-bezier(.22,1,.36,1);}
+@keyframes zzIn{from{transform:translateY(18px) scale(.96);opacity:0}to{transform:none;opacity:1}}
+.zz-hd{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
+.zz-hd h2{font-size:20px;margin:0;color:var(--text-main);}
+.zz-x{margin-left:auto;cursor:pointer;border:none;background:rgba(138,74,255,.12);color:var(--text-main);width:32px;height:32px;border-radius:50%;font-size:20px;line-height:32px;}
+.zz-info{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.zz-cell{background:rgba(138,74,255,.08);border:1px solid rgba(138,74,255,.2);border-radius:12px;padding:10px 12px;}
+.zz-cell span{display:block;font-size:11px;color:var(--text-sub);}
+.zz-cell b{display:block;font-size:14px;color:var(--text-main);margin-top:3px;}
+.zz-sec{font-size:13px;font-weight:800;color:var(--text-main);margin:16px 0 7px;}
+.zz-list{margin:0;padding-left:18px;font-size:12.5px;color:var(--text-sub);line-height:1.85;}
+.zz-note{background:rgba(138,74,255,.08);border:1px solid rgba(138,74,255,.22);border-radius:12px;padding:10px 12px;font-size:11.5px;color:var(--text-sub);line-height:1.7;}
+.zz-go{display:block;width:100%;border:none;cursor:pointer;margin-top:18px;color:#fff;font-size:16px;font-weight:800;
+  background:linear-gradient(135deg,#8a4aff,#b06bff);border-radius:24px;padding:14px;box-shadow:0 10px 26px rgba(138,74,255,.42);}
+.zz-go:hover{filter:brightness(1.1);} .zz-go:active{transform:scale(.98);}
+.zz-toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%) translateY(20px);opacity:0;pointer-events:none;
+  background:var(--card-bg);color:var(--text-main);border:2px solid var(--card-border);border-radius:22px;padding:11px 20px;font-size:13px;z-index:10009;transition:all .25s;box-shadow:0 10px 30px rgba(0,0,0,.3);}
+.zz-toast.zz-on{opacity:1;transform:translateX(-50%) translateY(0);}
 </style>
 </head>
 <body>
-<div id="snowLayer"></div><div id="gamePage">
+<div id="snowLayer"></div>
+<div id="gamePage">
   <div class="hero">
     <div id="themeToggle" title="切换模式">🌞</div>
     <span class="welcome">welcome to</span>
     <div class="title-row"><h1 class="page-title">尊者</h1><span class="site-label">的网站</span></div>
     <p class="slogan">让网页不再是单一的内容，而是让每个人都享受到丰富的乐趣。</p>
   </div>
+
+  <div class="section-title zz-sect">🛡️ 尊者工具 · 官方下载 <span class="sub">本站出品 · Android · 装好即用</span></div>
+  <div class="game-wrap">
+    <div class="game-item zz-card" id="zzCard" role="button" tabindex="0" aria-label="下载尊者工具">
+      <div class="zz-logo">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="zzg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c79bff"/><stop offset="1" stop-color="#8a4aff"/></linearGradient></defs>
+          <circle cx="50" cy="50" r="44" fill="none" stroke="url(#zzg)" stroke-width="3" opacity=".7"/>
+          <path d="M50 20 L76 31 L76 54 Q76 76 50 87 Q24 76 24 54 L24 31 Z" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M50 38 L50 62 M38 50 L62 50" stroke="url(#zzg)" stroke-width="7" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="zz-main">
+        <div class="zz-title">尊者工具 <span class="zz-badge">官方出品</span><span class="zz-ver" id="zzVer">v8.2.0</span></div>
+        <div class="zz-desc">面向大众的本地安全防护：装好即用，免 Root 即可全盘查杀与应用行为分析；可选 Root / Shizuku 解锁实时拦截。全程本机运行，不上传数据。</div>
+        <div class="zz-tags">
+          <span class="tag hot">🛡 全盘查杀</span><span class="tag">🔒 防锁机</span><span class="tag">🚫 广告拦截</span>
+          <span class="tag">🌐 联网防火墙</span><span class="tag green">⚡ 免 Root 可用</span>
+        </div>
+      </div>
+      <button class="zz-dlbtn" id="zzCta">⬇ 获取安装包</button>
+    </div>
+  </div>
+
   <div class="section-title">🎮 内置游戏 <span class="sub">纯前端 · 断网可玩 · 9 款</span></div>
   <div class="game-wrap">
     <div class="game-item" data-game="snake"><div class="inner"><div class="game-icon">🐍 <span class="icon-badge">经典</span></div><span class="game-name">贪吃蛇</span><div class="game-desc">方向键 / WASD / 滑动操控，吃食物变长，别撞墙。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">键盘/触屏</span></div></div></div>
     <div class="game-item" data-game="tetris"><div class="inner"><div class="game-icon">🧱 <span class="icon-badge">消除</span></div><span class="game-name">俄罗斯方块</span><div class="game-desc">←→移动，↑旋转，↓加速。堆满一行即可消除。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">键盘</span></div></div></div>
     <div class="game-item" data-game="g2048"><div class="inner"><div class="game-icon">🔢 <span class="icon-badge">数字</span></div><span class="game-name">2048</span><div class="game-desc">滑动合并相同数字，挑战合成 2048 方块。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">键盘/触屏</span></div></div></div>
     <div class="game-item" data-game="minesweeper"><div class="inner"><div class="game-icon">💣 <span class="icon-badge">益智</span></div><span class="game-name">扫雷</span><div class="game-desc">左键翻开，右键插旗。避开所有地雷即可获胜。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">鼠标</span></div></div></div>
-    <div class="game-item" data-game="memory"><div class="inner"><div class="game-icon">🃏 <span class="icon-badge">记忆</span></div><span class="game-name">记忆翻牌</span><div class="game-desc">翻开卡片记住图案位置，配对全部相同图案。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">鼠标/触屏</span></div></div></div><div class="game-item" data-game="rps"><div class="inner"><div class="game-icon">✊ <span class="icon-badge">对战</span></div><span class="game-name">石头剪刀布</span><div class="game-desc">和电脑猜拳，简单解压，连赢有惊喜。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">点击</span></div></div></div>
-  <div class="game-item" data-game="breakout"><div class="inner"><div class="game-icon">🏓 <span class="icon-badge">街机</span></div><span class="game-name">打砖块</span><div class="game-desc">移动挡板反弹小球，击碎所有砖块过关。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">键盘</span></div></div></div>
-  <div class="game-item" data-game="flappy"><div class="inner"><div class="game-icon">🐦 <span class="icon-badge">反应</span></div><span class="game-name">Flappy Bird</span><div class="game-desc">点击 / 空格扇动翅膀，穿过管道缝隙。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">点击/空格</span></div></div></div>
-  <div class="game-item" data-game="gomoku"><div class="inner"><div class="game-icon">⚫ <span class="icon-badge">棋类</span></div><span class="game-name">五子棋（人机）</span><div class="game-desc">15×15 棋盘，你先落黑子，五连即胜。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">鼠标/触屏</span></div></div></div>
-</div>
-<div class="section-title">🕹️ 经典外链 <span class="sub">免登录 · 新标签打开</span></div>
-<div class="game-wrap">
-  <a class="game-item" href="https://pvz.wan1234.com/" target="_blank"><div class="inner"><div class="game-icon">🌻 <span class="icon-badge">塔防</span></div><span class="game-name">植物大战僵尸</span><div class="game-desc">49 种植物 vs 26 类僵尸，经典塔防网页版。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
-  <a class="game-item" href="https://pvz.heheda.top/" target="_blank"><div class="inner"><div class="game-icon">🧟 <span class="icon-badge">备用</span></div><span class="game-name">PVZ 备用镜像</span><div class="game-desc">植物大战僵尸备用地址，主站拥挤时使用。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a><a class="game-item" href="https://mcjs.cc/" target="_blank"><div class="inner"><div class="game-icon">⛏️ <span class="icon-badge">沙盒</span></div><span class="game-name">我的世界网页版</span><div class="game-desc">纯免费 MC，支持单机与联机，打开即玩。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
-  <a class="game-item" href="https://mcjs.cn/" target="_blank"><div class="inner"><div class="game-icon">🌐 <span class="icon-badge">备用</span></div><span class="game-name">MC 备用镜像</span><div class="game-desc">网页版 MC 备用入口，主站卡顿时使用。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
-  <a class="game-item" href="https://66970010-boop.github.io/frog-miner/" target="_blank"><div class="inner"><div class="game-icon">🐸 <span class="icon-badge">放置</span></div><span class="game-name">奶蛙工厂</span><div class="game-desc">GitHub Pages 原创放置小游戏，点击奶蛙积累资源。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
-  <a class="game-item" href="https://playcsonline.com" target="_blank"><div class="inner"><div class="game-icon">🔫 <span class="icon-badge">射击</span></div><span class="game-name">Cs go</span><div class="game-desc">网页版 CS 反恐精英，免登录直接开战，经典射击。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">需联网</span></div></div></a>
-</div>
-<div class="section-title">🏆 大牌云游戏 <span class="sub">免登录云平台</span></div>
-<div class="game-wrap">
-  <a class="game-item" href="https://ys.mihoyo.com/cloud/" target="_blank"><div class="inner"><div class="game-icon">⛩️ <span class="icon-badge">开放世界</span></div><span class="game-name">云·原神</span><div class="game-desc">米哈游官方云游戏，浏览器秒玩提瓦特，无需下载 30G 客户端。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">大牌IP</span></div></div></a>
-  <a class="game-item" href="https://sr.mihoyo.com/cloud/" target="_blank"><div class="inner"><div class="game-icon">🚂 <span class="icon-badge">回合制</span></div><span class="game-name">云·崩坏：星穹铁道</span><div class="game-desc">米哈游官方云版，网页直接上车，低配设备也能流畅跑图。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">大牌IP</span></div></div></a>
-  <a class="game-item" href="https://dos.zone" target="_blank"><div class="inner"><div class="game-icon">💾 <span class="icon-badge">怀旧</span></div><span class="game-name">DOS.Zone</span><div class="game-desc">上千款 90 年代大牌 PC 游戏在线玩：极品飞车、帝国时代等。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">千款经典</span></div></div></a>
-</div><div class="contact" style="width:100%;margin-top:56px;padding:26px 20px;text-align:center;background:var(--card-bg);border:2.5px solid var(--card-border);border-radius:18px">
+    <div class="game-item" data-game="memory"><div class="inner"><div class="game-icon">🃏 <span class="icon-badge">记忆</span></div><span class="game-name">记忆翻牌</span><div class="game-desc">翻开卡片记住图案位置，配对全部相同图案。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">鼠标/触屏</span></div></div></div>
+    <div class="game-item" data-game="rps"><div class="inner"><div class="game-icon">✊ <span class="icon-badge">对战</span></div><span class="game-name">石头剪刀布</span><div class="game-desc">和电脑猜拳，简单解压，连赢有惊喜。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">点击</span></div></div></div>
+    <div class="game-item" data-game="breakout"><div class="inner"><div class="game-icon">🏓 <span class="icon-badge">弹球</span></div><span class="game-name">打砖块</span><div class="game-desc">←→ 移动挡板反弹小球，击碎全部砖块即可过关。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">键盘</span></div></div></div>
+    <div class="game-item" data-game="flappy"><div class="inner"><div class="game-icon">🐦 <span class="icon-badge">反应</span></div><span class="game-name">Flappy</span><div class="game-desc">点击画面拍翅膀，穿过管道别撞地。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">点击</span></div></div></div>
+    <div class="game-item" data-game="gomoku"><div class="inner"><div class="game-icon">⚫ <span class="icon-badge">棋类</span></div><span class="game-name">五子棋</span><div class="game-desc">点击棋盘落子，先连成五子者获胜。</div><div class="tags"><span class="tag hot">内置</span><span class="tag">点击</span></div></div></div>
+  </div>
+  <div class="section-title">🕹️ 经典外链 <span class="sub">免登录 · 新标签打开</span></div>
+  <div class="game-wrap">
+    <a class="game-item" href="https://pvz.wan1234.com/" target="_blank"><div class="inner"><div class="game-icon">🌻 <span class="icon-badge">塔防</span></div><span class="game-name">植物大战僵尸</span><div class="game-desc">49 种植物 vs 26 类僵尸，经典塔防网页版。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
+    <a class="game-item" href="https://pvz.heheda.top/" target="_blank"><div class="inner"><div class="game-icon">🧟 <span class="icon-badge">备用</span></div><span class="game-name">PVZ 备用镜像</span><div class="game-desc">植物大战僵尸备用地址，主站拥挤时使用。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
+    <a class="game-item" href="https://mcjs.cc/" target="_blank"><div class="inner"><div class="game-icon">⛏️ <span class="icon-badge">沙盒</span></div><span class="game-name">我的世界网页版</span><div class="game-desc">纯免费 MC，支持单机与联机，打开即玩。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
+    <a class="game-item" href="https://mcjs.cn/" target="_blank"><div class="inner"><div class="game-icon">🌐 <span class="icon-badge">备用</span></div><span class="game-name">MC 备用镜像</span><div class="game-desc">网页版 MC 备用入口，主站卡顿时使用。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
+    <a class="game-item" href="https://66970010-boop.github.io/frog-miner/" target="_blank"><div class="inner"><div class="game-icon">🐸 <span class="icon-badge">放置</span></div><span class="game-name">奶蛙工厂</span><div class="game-desc">GitHub Pages 原创放置小游戏，点击奶蛙积累资源。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
+    <a class="game-item" href="https://playcsonline.com" target="_blank"><div class="inner"><div class="game-icon">🔫 <span class="icon-badge">射击</span></div><span class="game-name">Cs go</span><div class="game-desc">网页版 CS 反恐精英，免登录直接开战，经典射击。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">需联网</span></div></div></a>
+    <a class="game-item" href="https://ev.io/" target="_blank"><div class="inner"><div class="game-icon">🌐 <span class="icon-badge">射击</span></div><span class="game-name">Ev.io</span><div class="game-desc">免费浏览器 FPS 射击游戏，无需下载，直接开战。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
+    <a class="game-item" href="https://venge.io/" target="_blank"><div class="inner"><div class="game-icon">⚔️ <span class="icon-badge">射击</span></div><span class="game-name">Venge.io</span><div class="game-desc">FPS.io 射击游戏，4 种英雄、自定义武器，免费畅玩。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">新标签</span></div></div></a>
+  </div>
+  <div class="section-title">🏆 大牌云游戏 <span class="sub">免登录云平台</span></div>
+  <div class="game-wrap">
+    <a class="game-item" href="https://ys.mihoyo.com/cloud/" target="_blank"><div class="inner"><div class="game-icon">⛩️ <span class="icon-badge">开放世界</span></div><span class="game-name">云·原神</span><div class="game-desc">米哈游官方云游戏，浏览器秒玩提瓦特，无需下载 30G 客户端。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">大牌IP</span></div></div></a>
+    <a class="game-item" href="https://sr.mihoyo.com/cloud/" target="_blank"><div class="inner"><div class="game-icon">🚂 <span class="icon-badge">回合制</span></div><span class="game-name">云·崩坏：星穹铁道</span><div class="game-desc">米哈游官方云版，网页直接上车，低配设备也能流畅跑图。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">大牌IP</span></div></div></a>
+    <a class="game-item" href="https://dos.zone" target="_blank"><div class="inner"><div class="game-icon">💾 <span class="icon-badge">怀旧</span></div><span class="game-name">DOS.Zone</span><div class="game-desc">上千款 90 年代大牌 PC 游戏在线玩：极品飞车、帝国时代等。</div><div class="tags"><span class="tag">免登录</span><span class="tag green">千款经典</span></div></div></a>
+  </div>
+  <div class="contact" style="width:100%;margin-top:56px;padding:26px 20px;text-align:center;background:var(--card-bg);border:2.5px solid var(--card-border);border-radius:18px">
     <div style="font-size:16px;color:#808080;font-weight:500;margin-bottom:10px">想联系我？或想要提出您的宝贵意见？别见外！任何意见都可以提，尽管联系我！</div>
     <div style="font-size:16px;color:#808080;font-weight:500">联系方式:网易邮箱:zndnbnb@163.com</div>
   </div>
 </div>
 
 <div class="game-modal" id="gameModal"><div class="board"><button class="close-btn" id="closeBtn">×</button><div id="gameContent"></div></div></div>
+
+<!-- 尊者工具 · 下载安装弹窗 -->
+<div class="zz-modal" id="zzMask" role="dialog" aria-modal="true" aria-label="下载尊者工具">
+  <div class="zz-board">
+    <div class="zz-hd"><h2>⬇ 尊者工具 · 下载安装</h2><button class="zz-x" id="zzX" aria-label="关闭">×</button></div>
+    <div class="zz-info">
+      <div class="zz-cell"><span>当前版本</span><b id="zzMVer">8.2.0 (8)</b></div>
+      <div class="zz-cell"><span>系统要求</span><b>Android 8.0+</b></div>
+      <div class="zz-cell"><span>安装包大小</span><b id="zzSize">以实际文件为准</b></div>
+      <div class="zz-cell"><span>更新方式</span><b>直接覆盖安装</b></div>
+    </div>
+    <div class="zz-sec">本次更新</div>
+    <ul class="zz-list">
+      <li>面向大众：装好即用，无需 Root 也能开始守护</li>
+      <li>全新界面与开场体验，视觉更统一</li>
+      <li>广告拦截与联网管控，日常使用更省心</li>
+      <li>兼容更多机型，权限状态一目了然</li>
+    </ul>
+    <div class="zz-sec">安装与权限说明</div>
+    <ul class="zz-list">
+      <li>首次打开按需授予悬浮窗、通知、文件访问等权限</li>
+      <li>Root 或 Shizuku 为可选增强，不授予也能用基础防护</li>
+      <li>全部检测在本机完成，不上传、不回传任何数据</li>
+    </ul>
+    <div class="zz-note" style="margin-top:14px">安装提示：下载完成后点击安装包；若系统提示「未知来源」，请允许本次安装。首次打开按需授予权限即可，基础防护无需 Root。</div>
+    <button class="zz-go" id="zzDl">⬇ 下载安装包（APK）</button>
+  </div>
+</div>
+<div class="zz-toast" id="zzToast">提示</div>
 
 <div id="bottomNav">
   <div class="nav-item active" id="navHome"><div class="nav-icon-wrap">🏠</div><span>首页</span></div>
@@ -205,7 +316,8 @@ body.dark-mode {
   <div class="nav-item" id="navMine"><div class="nav-icon-wrap">👤</div><span>我的</span></div>
 </div>
 
-<div class="friend-menu" id="friendMenu"></div><div id="libraryPanel">
+<div class="friend-menu" id="friendMenu"></div>
+<div id="libraryPanel">
   <div class="lib-header"><span class="lib-title">🎮 免登录大型游戏大全</span><span class="lib-close" id="libClose">×</span></div>
   <div class="lib-body">
     <a class="lib-item" href="https://poki.com/zh" target="_blank"><div class="lib-icon">🎮</div><div class="lib-name">Poki宝玩</div><div class="lib-desc">全球免登录H5</div></a>
@@ -229,7 +341,9 @@ body.dark-mode {
     <input type="text" class="chat-input" id="chatInput" placeholder="说点什么...">
     <button class="chat-send" id="chatSend">发送</button>
   </div>
-</div><div id="userPanel">
+</div>
+
+<div id="userPanel">
   <div class="up-header"><span class="chat-title">👤 个人中心</span><span class="up-close" id="upClose">×</span></div>
   <div class="up-body">
     <div class="up-avatar" id="upAvatar">🐶</div>
@@ -242,7 +356,7 @@ body.dark-mode {
   <div id="noticePanel">
     <div class="notice-title">通知</div>
     <div class="notice-content">
-      <p><strong>更新内容:</strong><br>1.本站新增:<br>游戏:Cs go和奶蛙工厂<br>重头戏:本站新加与AI聊天功能<br>注:正在测试中，可能有错误请见量！但站主已经在闭关全力研究中了T^T</p>
+      <p><strong>更新内容:</strong><br>1.本站新增:<br>游戏:ev.io 和 venge.io<br>本站主自主研发新项目:<br><span class="kw kw-title">《尊者工具》</span><br><span class="kw kw-label">介绍:</span><span class="kw kw-product kw-nowrap">尊者工具</span> —— 以<span class="kw kw-core">「隐私优先 · 终端自治」</span>为设计内核的本地安全中枢，基于<span class="kw kw-core">零信任架构</span>与<span class="kw kw-core">端侧可信计算</span>，<span class="kw kw-product kw-nowrap">尊者工具</span>构建了一套<span class="kw kw-core">多层纵深防御矩阵</span>：以<span class="kw kw-core">多引擎协同评分</span>、<span class="kw kw-core">行为习性画像</span>与<span class="kw kw-core">SHA-256 样本指纹比对</span>为核心判据，对<span class="kw kw-core">APK / DEX</span>实施<span class="kw kw-core">静态风险量化</span>；依托<span class="kw kw-core">前台进程快照</span>与<span class="kw kw-core">下载目录事件监听</span>实现<span class="kw kw-core">运行时行为感知</span>，<span class="kw kw-core">四档响应策略</span>按威胁等级自动执行<span class="kw kw-core">强停、压制与接管</span>。全链路<span class="kw kw-core">本地执行</span>，<span class="kw kw-core">数据不出端</span>，<span class="kw kw-core">无云端回传</span>。免<span class="kw kw-core">Root</span>即可启用<span class="kw kw-core">基础检测</span>，<span class="kw kw-core">Root / Shizuku</span>通道解锁<span class="kw kw-core">实时拦截</span>与<span class="kw kw-core">静默处置</span>——不依赖<span class="kw kw-core">无障碍</span>，不妥协于<span class="kw kw-core">权限受限环境</span>。<br><span class="kw kw-label">站主留言:</span>欢迎您进行下载体验！<span class="kw kw-product kw-nowrap">尊者工具</span>永远欢迎您的到来！</p>
       <p><strong>本站说明:</strong><br>本站上方所有游戏都免登录！免注册！点击即玩！<br>下方云游戏大多可以密码、邮箱登录，少量借助软件请见量！</p>
       <p><strong>本站初衷:</strong><br>让网页不再是单一的内容，而是让每个人都享受到丰富的乐趣。</p>
     </div>
@@ -251,7 +365,9 @@ body.dark-mode {
 </div>
 <script>
 var games = {};
-(function(){var layer=document.getElementById('snowLayer');if(!layer)return;for(var i=0;i<160;i++){var f=document.createElement('div');f.className='flake';var s=Math.random()*2.6+1.1;f.style.width=s+'px';f.style.height=s+'px';f.style.left=Math.random()*100+'vw';f.style.animationDuration=(Math.random()*13+9)+'s';f.style.animationDelay=(Math.random()*16)+'s';f.style.opacity=Math.random()*0.45+0.4;layer.appendChild(f);}})();games.snake=function(){
+(function(){var layer=document.getElementById('snowLayer');if(!layer)return;for(var i=0;i<160;i++){var f=document.createElement('div');f.className='flake';var s=Math.random()*2.6+1.1;f.style.width=s+'px';f.style.height=s+'px';f.style.left=Math.random()*100+'vw';f.style.animationDuration=(Math.random()*13+9)+'s';f.style.animationDelay=(Math.random()*16)+'s';f.style.opacity=Math.random()*0.45+0.4;layer.appendChild(f);}})();
+
+games.snake=function(){
   var wrap=document.getElementById('gameContent');
   wrap.innerHTML='<h2>🐍 贪吃蛇</h2><div class="info" id="snScore">得分：0　最高：0</div><canvas id="snCv" width="400" height="400"></canvas><button class="restart-btn" onclick="games.snake()">重新开始</button>';
   var cv=document.getElementById('snCv'),ctx=cv.getContext('2d'),S=20,C=20,R=20,snake,dir,food,score,timer,alive,best=+localStorage.getItem('snBest')||0;
@@ -263,7 +379,9 @@ var games = {};
   var key=function(e){var k=e.key;if((k==='ArrowUp'||k==='w')&&dir.y!==1)dir={x:0,y:-1};else if((k==='ArrowDown'||k==='s')&&dir.y!==-1)dir={x:0,y:1};else if((k==='ArrowLeft'||k==='a')&&dir.x!==1)dir={x:-1,y:0};else if((k==='ArrowRight'||k==='d')&&dir.x!==-1)dir={x:1,y:0};};
   document.addEventListener('keydown',key);reset();
   return function(){clearInterval(timer);document.removeEventListener('keydown',key);};
-};games.tetris=function(){
+};
+
+games.tetris=function(){
   var wrap=document.getElementById('gameContent');
   wrap.innerHTML='<h2>🧱 俄罗斯方块</h2><div class="info" id="tetScore">得分：0　行数：0</div><canvas id="tetCv" width="240" height="480"></canvas><button class="restart-btn" onclick="games.tetris()">重新开始</button>';
   var cv=document.getElementById('tetCv'),ctx=cv.getContext('2d'),COLS=12,ROWS=20,S=20;
@@ -280,7 +398,8 @@ var games = {};
   var key=function(e){if(over)return;var k=e.key;if(k==='ArrowLeft'&&!collide(px-1,py,piece))px--;else if(k==='ArrowRight'&&!collide(px+1,py,piece))px++;else if(k==='ArrowDown'&&!collide(px,py+1,piece))py++;else if(k==='ArrowUp'||k===' '){var rot=piece[0].map(function(_,i){return piece.map(function(r){return r[i];}).reverse();});if(!collide(px,py,rot))piece=rot;}draw();};
   document.addEventListener('keydown',key);reset();
   return function(){clearInterval(timer);document.removeEventListener('keydown',key);};
-};games.g2048=function(){
+};
+games.g2048=function(){
   var wrap=document.getElementById('gameContent');
   wrap.innerHTML='<h2>🔢 2048</h2><div class="info" id="g2Score">分数：0　最高：0</div><div id="g2Grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:340px;margin:0 auto;background:rgba(0,0,0,0.3);padding:10px;border-radius:12px;"></div><button class="restart-btn" onclick="games.g2048()">重新开始</button>';
   var grid=document.getElementById('g2Grid'),board,score,best=+localStorage.getItem('g2Best')||0;
@@ -292,7 +411,9 @@ var games = {};
   var key=function(e){var k=e.key;if(k==='ArrowLeft'||k==='a')move('left');else if(k==='ArrowRight'||k==='d')move('right');else if(k==='ArrowUp'||k==='w')move('up');else if(k==='ArrowDown'||k==='s')move('down');};
   document.addEventListener('keydown',key);reset();
   return function(){document.removeEventListener('keydown',key);};
-};games.minesweeper=function(){
+};
+
+games.minesweeper=function(){
   var wrap=document.getElementById('gameContent');
   wrap.innerHTML='<h2>💣 扫雷</h2><div class="info" id="msInfo">💣 12　✅ 0</div><div id="msGrid" style="display:inline-block;"></div><button class="restart-btn" onclick="games.minesweeper()">重新开始</button>';
   var W=9,H=9,MINES=12,grid,revealed,flagged,over;
@@ -303,18 +424,22 @@ var games = {};
   function checkWin(){for(var r=0;r<H;r++)for(var c=0;c<W;c++)if(!grid[r][c].mine&&!revealed[r][c])return;over=true;document.getElementById('msInfo').textContent='🎉 扫雷成功！';}
   function render(){var g=document.getElementById('msGrid');g.innerHTML='';for(var r=0;r<H;r++)for(var c=0;c<W;c++){(function(r,c){var btn=document.createElement('button');btn.style.cssText='width:34px;height:34px;margin:1px;font-weight:bold;font-size:14px;';if(!revealed[r][c]){btn.style.background=flagged[r][c]?'#4a1a6b':'rgba(255,255,255,0.1)';btn.textContent=flagged[r][c]?'🚩':'';}else if(grid[r][c].mine){btn.style.background='#8a1a1a';btn.textContent='💣';}else{btn.style.background='rgba(200,190,230,0.2)';btn.style.color=grid[r][c].adj===1?'#4a9aff':grid[r][c].adj===2?'#2a8a2a':'#c0a0ff';btn.textContent=grid[r][c].adj||'';}btn.addEventListener('click',function(){reveal(r,c);});btn.addEventListener('contextmenu',function(e){e.preventDefault();toggleFlag(r,c);});g.appendChild(btn);})(r,c);}}
   reset();return function(){};
-};games.memory=function(){
+};
+games.memory=function(){
   var wrap=document.getElementById('gameContent');wrap.innerHTML='<h2>🃏 记忆翻牌</h2><div id="memGrid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:360px;margin:0 auto;"></div><button class="restart-btn" onclick="games.memory()">重新开始</button>';
   var icons=['🍎','🍌','🍇','🍓','🍒','🥝','🍑','🍍'],deck=icons.concat(icons).sort(function(){return Math.random()-0.5;}),flipped=[],matched=0,grid=document.getElementById('memGrid');
   deck.forEach(function(icon){var card=document.createElement('div');card.style.cssText='aspect-ratio:1;background:linear-gradient(135deg,#4a1a6b,#8a4aff);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:30px;cursor:pointer;color:transparent;';card.textContent=icon;card.onclick=function(){if(card.style.color==='rgb(255, 255, 255)'||card.dataset.done)return;card.style.color='#fff';flipped.push({el:card,icon:icon});if(flipped.length===2){if(flipped[0].icon===flipped[1].icon){flipped.forEach(function(f){f.el.dataset.done=true;f.el.style.background='#22c55e';});matched++;flipped=[];if(matched===8)setTimeout(function(){alert('🎉 全部配对成功！');},200);}else{setTimeout(function(){flipped.forEach(function(f){f.el.style.color='transparent';});flipped=[];},500);}}};grid.appendChild(card);});
   return function(){};
 };
+
 games.rps=function(){
   var wrap=document.getElementById('gameContent');wrap.innerHTML='<h2>✊ 石头剪刀布</h2><div id="rpsResult" style="font-size:20px;margin:20px 0;color:#fff;">选择出拳</div><div style="display:flex;gap:10px;justify-content:center;" id="rpsBtns"></div>';
   var opts=['✊','✋','✌️'],btns=document.getElementById('rpsBtns');
   opts.forEach(function(o,i){var b=document.createElement('button');b.className='restart-btn';b.textContent=o;b.style.fontSize='32px';b.onclick=function(){var cpu=~~(Math.random()*3),res=document.getElementById('rpsResult');if(i===cpu)res.textContent='平局！';else if((i===0&&cpu===2)||(i===1&&cpu===0)||(i===2&&cpu===1))res.textContent='你赢了！';else res.textContent='你输了！';};btns.appendChild(b);});
   return function(){};
-};games.breakout=function(){
+};
+
+games.breakout=function(){
   var wrap=document.getElementById('gameContent');wrap.innerHTML='<h2>🏓 打砖块</h2><div class="info" id="brScore">得分：0</div><canvas id="brCv" width="400" height="300" style="background:#000;"></canvas><button class="restart-btn" onclick="games.breakout()">重新开始</button>';
   var ctx=document.getElementById('brCv').getContext('2d'),px=160,bx=200,by=250,dx=2,dy=-2,score=0,bricks=[];
   for(var r=0;r<3;r++)for(var c=0;c<6;c++)bricks.push({x:c*60+10,y:r*20+20,w:50,h:15,alive:true});
@@ -329,6 +454,7 @@ games.rps=function(){
   document.addEventListener('keydown',key);
   return function(){clearInterval(loop);document.removeEventListener('keydown',key);};
 };
+
 games.flappy=function(){
   var wrap=document.getElementById('gameContent');wrap.innerHTML='<h2>🐦 Flappy</h2><canvas id="flCv" width="300" height="400" style="background:#70c5ce;"></canvas><button class="restart-btn" onclick="games.flappy()">重新开始</button>';
   var cv=document.getElementById('flCv'),ctx=cv.getContext('2d'),y=200,vy=0,score=0,pipes=[];
@@ -343,7 +469,9 @@ games.flappy=function(){
   },30);
   cv.onclick=function(){vy=-6;};
   return function(){clearInterval(loop);cv.onclick=null;};
-};games.gomoku=function(){
+};
+
+games.gomoku=function(){
   var wrap=document.getElementById('gameContent');wrap.innerHTML='<h2>⚫ 五子棋</h2><canvas id="gmCv" width="300" height="300" style="background:#dcb35c;"></canvas><button class="restart-btn" onclick="games.gomoku()">重新开始</button>';
   var cv=document.getElementById('gmCv'),ctx=cv.getContext('2d');
   for(var i=0;i<15;i++){ctx.beginPath();ctx.moveTo(i*20+10,10);ctx.lineTo(i*20+10,290);ctx.stroke();ctx.beginPath();ctx.moveTo(10,i*20+10);ctx.lineTo(290,i*20+10);ctx.stroke();}
@@ -358,7 +486,9 @@ function openGame(name){
   modal.classList.add('open');content.innerHTML='';window.cleanup=games[name]()||null;
 }
 document.getElementById('closeBtn').onclick=function(){document.getElementById('gameModal').classList.remove('open');if(window.cleanup)window.cleanup();};
-document.querySelectorAll('.game-item[data-game]').forEach(function(el){el.onclick=function(){openGame(el.getAttribute('data-game'));};});(function(){
+document.querySelectorAll('.game-item[data-game]').forEach(function(el){el.onclick=function(){openGame(el.getAttribute('data-game'));};});
+
+(function(){
   var themeBtn=document.getElementById('themeToggle');
   if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark-mode');themeBtn.textContent='🌙';}
   themeBtn.onclick=function(){
@@ -377,27 +507,29 @@ document.querySelectorAll('.game-item[data-game]').forEach(function(el){el.oncli
   navMine.onclick=function(){setActive(navMine);closeAll();userPanel.classList.add('open');};
   document.getElementById('libClose').onclick=function(){libraryPanel.classList.remove('open');setActive(navHome);};
   document.getElementById('chatClose').onclick=function(){chatPanel.classList.remove('open');};
-  document.getElementById('upClose').onclick=function(){userPanel.classList.remove('open');};var me=JSON.parse(localStorage.getItem('zs_me'))||{id:'u1',name:'用户1',avatar:'🐶'};
-var aiUsers=[{id:'u2',name:'张伟',avatar:'🐯'},{id:'u3',name:'李强',avatar:'🐻'},{id:'u4',name:'王芳',avatar:'🦊'}];
-var friends=JSON.parse(localStorage.getItem('zs_friends'))||[];
-var publicMsgs=JSON.parse(localStorage.getItem('zs_public'))||[];
-var privateMsgs=JSON.parse(localStorage.getItem('zs_private'))||{};
-function saveChat(){localStorage.setItem('zs_friends',JSON.stringify(friends));localStorage.setItem('zs_public',JSON.stringify(publicMsgs));localStorage.setItem('zs_private',JSON.stringify(privateMsgs));}
-var currentChat='public',inFriendsView=false;
-var body=document.getElementById('chatBody'),titleEl=document.getElementById('chatTitle');
-var backBtn=document.getElementById('chatBack'),friendsBtn=document.getElementById('chatFriendsBtn');
-function renderMessages(){
-  body.innerHTML='';document.getElementById('chatInputBar').style.display='flex';
-  if(inFriendsView){
-    titleEl.textContent='👥 我的好友';backBtn.style.display='none';document.getElementById('chatInputBar').style.display='none';
-    if(friends.length===0){body.innerHTML='<div style="text-align:center;color:rgba(255,255,255,0.6);padding:30px">还没有好友哦～<br>点击别人头像即可添加</div>';return;}
-    friends.forEach(function(f){var item=document.createElement('div');item.style.cssText='display:flex;gap:10px;padding:10px;background:rgba(255,255,255,0.08);border-radius:10px;margin-bottom:8px;cursor:pointer;border:1px solid rgba(255,255,255,0.15);';item.innerHTML='<div class="chat-avatar">'+f.avatar+'</div><div style="color:#fff;font-weight:bold;">'+f.name+'</div>';item.onclick=function(){currentChat=f.id;inFriendsView=false;renderMessages();};body.appendChild(item);});
-    return;
+  document.getElementById('upClose').onclick=function(){userPanel.classList.remove('open');};
+  var me=JSON.parse(localStorage.getItem('zs_me'))||{id:'u1',name:'用户1',avatar:'🐶'};
+  var aiUsers=[{id:'u2',name:'张伟',avatar:'🐯'},{id:'u3',name:'李强',avatar:'🐻'},{id:'u4',name:'王芳',avatar:'🦊'}];
+  var friends=JSON.parse(localStorage.getItem('zs_friends'))||[];
+  var publicMsgs=JSON.parse(localStorage.getItem('zs_public'))||[];
+  var privateMsgs=JSON.parse(localStorage.getItem('zs_private'))||{};
+  function saveChat(){localStorage.setItem('zs_friends',JSON.stringify(friends));localStorage.setItem('zs_public',JSON.stringify(publicMsgs));localStorage.setItem('zs_private',JSON.stringify(privateMsgs));}
+  var currentChat='public',inFriendsView=false;
+  var body=document.getElementById('chatBody'),titleEl=document.getElementById('chatTitle');
+  var backBtn=document.getElementById('chatBack'),friendsBtn=document.getElementById('chatFriendsBtn');
+  function renderMessages(){
+    body.innerHTML='';document.getElementById('chatInputBar').style.display='flex';
+    if(inFriendsView){
+      titleEl.textContent='👥 我的好友';backBtn.style.display='none';document.getElementById('chatInputBar').style.display='none';
+      if(friends.length===0){body.innerHTML='<div style="text-align:center;color:rgba(255,255,255,0.6);padding:30px">还没有好友哦～<br>点击别人头像即可添加</div>';return;}
+      friends.forEach(function(f){var item=document.createElement('div');item.style.cssText='display:flex;gap:10px;padding:10px;background:rgba(255,255,255,0.08);border-radius:10px;margin-bottom:8px;cursor:pointer;border:1px solid rgba(255,255,255,0.15);';item.innerHTML='<div class="chat-avatar">'+f.avatar+'</div><div style="color:#fff;font-weight:bold;">'+f.name+'</div>';item.onclick=function(){currentChat=f.id;inFriendsView=false;renderMessages();};body.appendChild(item);});
+      return;
+    }
+    if(currentChat==='public'){titleEl.textContent='🌍 全部聊天';backBtn.style.display='none';publicMsgs.forEach(renderMsg);}
+    else{var fr=friends.filter(function(x){return x.id===currentChat;})[0];if(!fr){currentChat='public';renderMessages();return;}titleEl.textContent=fr.avatar+' '+fr.name;backBtn.style.display='flex';(privateMsgs[currentChat]||[]).forEach(renderMsg);}
+    setTimeout(function(){body.scrollTop=body.scrollHeight;},30);
   }
-  if(currentChat==='public'){titleEl.textContent='🌍 全部聊天';backBtn.style.display='none';publicMsgs.forEach(renderMsg);}
-  else{var fr=friends.filter(function(x){return x.id===currentChat;})[0];if(!fr){currentChat='public';renderMessages();return;}titleEl.textContent=fr.avatar+' '+fr.name;backBtn.style.display='flex';(privateMsgs[currentChat]||[]).forEach(renderMsg);}
-  setTimeout(function(){body.scrollTop=body.scrollHeight;},30);
-}function renderMsg(m){
+  function renderMsg(m){
     var isSelf=(m.from===me.id);
     var div=document.createElement('div');div.className='chat-msg'+(isSelf?' self':'');
     var av=document.createElement('div');av.className='chat-avatar';av.textContent=m.avatar;
@@ -407,8 +539,6 @@ function renderMessages(){
   document.addEventListener('click',function(){document.getElementById('friendMenu').style.display='none';});
   backBtn.onclick=function(){currentChat='public';inFriendsView=false;renderMessages();};
   friendsBtn.onclick=function(){inFriendsView=!inFriendsView;if(inFriendsView)currentChat='public';renderMessages();};
-  
-  // 核心：完全异步 Fetch，不跳转页面，直接在聊天框渲染
   async function callAI(msg, aiName){
     try{
       var prompt = encodeURIComponent("你现在是一个真实的年轻中国网友，名字叫" + aiName + "。回复必须极度口语化、接地气，绝不能有AI的客套话。懂网络热词，简短1-2句。用户说：" + msg);
@@ -416,13 +546,10 @@ function renderMessages(){
       return await res.text();
     }catch(e){return "啊这...网络有点卡，但我懂你意思！";}
   }
-  
-  // 发送事件，拦截默认行为，保证不跳转
   document.getElementById('chatSend').onclick=async function(e){
     if(e) e.preventDefault();
     var input=document.getElementById('chatInput'),text=input.value.trim();if(!text)return;input.value='';
     var myMsg={from:me.id,name:me.name,avatar:me.avatar,text:text};
-    
     if(currentChat==='public'){
       publicMsgs.push(myMsg);saveChat();renderMessages();
       var ai=aiUsers[~~(Math.random()*aiUsers.length)];
@@ -441,13 +568,65 @@ function renderMessages(){
     }
     return false;
   };
-  
   document.getElementById('chatInput').addEventListener('keydown',function(e){if(e.key==='Enter')document.getElementById('chatSend').click();});
   var EMOJIS=['🐶','🐱','🐭','🐹','🐰','🦊','🐻','🐼','🐨','🐯','🦁','🐮','🐷','🐸','🐵'];
   document.getElementById('upChangeAvatar').onclick=function(){me.avatar=EMOJIS[~~(Math.random()*EMOJIS.length)];localStorage.setItem('zs_me',JSON.stringify(me));document.getElementById('upAvatar').textContent=me.avatar;};
   document.getElementById('upAvatar').textContent=me.avatar;
   if(publicMsgs.length===0){publicMsgs.push({from:'u2',name:'张伟',avatar:'🐯',text:'欢迎来到尊者游戏厅！'});saveChat();}
   renderMessages();
+})();
+</script>
+
+<!-- ===== 下载卡片交互：站主只需在配置区填写安装包地址 ===== -->
+<script>
+(function(){
+  var CONFIG = {
+    apkUrl: "",              // 必填：你的 APK 真实下载地址，例：https://你的域名/apk/zunzhe-8.2.0.apk
+    apkSize: "",             // 可选：如 "18.6 MB"，留空则显示"以实际文件为准"
+    version: "8.2.0 (8)"     // 显示用版本号
+  };
+
+  var card  = document.getElementById('zzCard'),
+      cta   = document.getElementById('zzCta'),
+      mask  = document.getElementById('zzMask'),
+      xBtn  = document.getElementById('zzX'),
+      dl    = document.getElementById('zzDl'),
+      toast = document.getElementById('zzToast');
+  if (!card || !mask || !dl) return;
+
+  var shortV = CONFIG.version.replace(/\s*\(.*\)\s*$/, '');
+  var verEl  = document.getElementById('zzVer');   if (verEl)  verEl.textContent  = 'v' + shortV;
+  var mverEl = document.getElementById('zzMVer');  if (mverEl) mverEl.textContent = CONFIG.version;
+  if (CONFIG.apkSize) { var sz = document.getElementById('zzSize'); if (sz) sz.textContent = CONFIG.apkSize; }
+
+  function toastMsg(msg){
+    if (!toast) return;
+    toast.textContent = msg; toast.classList.add('zz-on');
+    clearTimeout(toastMsg._t);
+    toastMsg._t = setTimeout(function(){ toast.classList.remove('zz-on'); }, 2800);
+  }
+  function openM(){ mask.classList.add('zz-open'); document.body.style.overflow = 'hidden'; }
+  function closeM(){ mask.classList.remove('zz-open'); document.body.style.overflow = ''; }
+
+  card.addEventListener('click', openM);
+  card.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openM(); } });
+  if (cta) cta.addEventListener('click', function(e){ e.stopPropagation(); openM(); });
+  if (xBtn) xBtn.addEventListener('click', closeM);
+  mask.addEventListener('click', function(e){ if (e.target === mask) closeM(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeM(); });
+
+  dl.addEventListener('click', function(){
+    if (!CONFIG.apkUrl || !/^https?:\/\//i.test(CONFIG.apkUrl)) {
+      toastMsg('下载地址尚未配置，请联系站主获取安装包');
+      return;
+    }
+    var a = document.createElement('a');
+    a.href = CONFIG.apkUrl;
+    a.setAttribute('download', '尊者工具-' + shortV + '.apk');
+    a.setAttribute('target', '_blank'); a.rel = 'noopener';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    toastMsg('已开始下载，完成后点击安装包即可安装');
+  });
 })();
 </script>
 </body>
